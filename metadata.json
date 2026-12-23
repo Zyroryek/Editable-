@@ -1,0 +1,6 @@
+{
+  "name": "Editable Creative Studio",
+  "description": "An independent, design-led creative technology studio in Kanchipuram, Tamil Nadu, India uniting branding, web engineering, software, UI/UX, and motion. Bringing Purpose to Pixels.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

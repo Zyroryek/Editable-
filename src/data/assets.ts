@@ -1,6 +1,10 @@
 /**
  * Single source-of-truth manifest for all studio visual assets and live portfolio previews.
  */
+import serviceUiUxImg from '../assets/images/service_uiux_minimal_1798028040562.jpg';
+import serviceWebDevImg from '../assets/images/service_webdev_minimal_1798028040686.jpg';
+import serviceVideoImg from '../assets/images/service_video_minimal_1798028042539.jpg';
+import serviceSoftwareImg from '../assets/images/service_software_minimal_1798028040990.jpg';
 
 export interface AssetEntry {
   id: string;
@@ -23,47 +27,47 @@ export const ASSETS = {
   services: {
     uiux: {
       id: 'photo-service-uiux',
-      title: 'UI/UX Design Optical Glass Study',
+      title: 'UI/UX Design Smoked Glass Study',
       category: 'Studio Photography' as const,
-      url: '/src/assets/images/service_uiux_apple_1797084593090.jpg',
+      url: serviceUiUxImg,
       source: 'https://editablecompany.co.in/',
       author: 'Editable Creative Studio Visual Archive',
       license: 'Commercial Studio Asset',
-      fallback: '/src/assets/images/service_uiux_apple_1797084593090.jpg',
-      alt: 'Floating dark frosted glass interface planes and wireframe grids on matte obsidian',
+      fallback: serviceUiUxImg,
+      alt: 'Three floating frosted smoked-glass geometric monoliths over matte obsidian slate',
     },
     website: {
       id: 'photo-service-webdev',
-      title: 'Website Development Studio Display',
+      title: 'Website Development Titanium Display',
       category: 'Studio Photography' as const,
-      url: '/src/assets/images/service_webdev_apple_1797084593372.jpg',
+      url: serviceWebDevImg,
       source: 'https://editablecompany.co.in/',
       author: 'Editable Creative Studio Visual Archive',
       license: 'Commercial Studio Asset',
-      fallback: '/src/assets/images/service_webdev_apple_1797084593372.jpg',
-      alt: 'Frameless brushed titanium studio display showcasing a minimalist glowing web grid',
+      fallback: serviceWebDevImg,
+      alt: 'Ultra-thin brushed titanium display slab displaying minimalist silver and blue geometric grid lines',
     },
     video: {
       id: 'photo-service-video',
       title: 'Video Editing Cinema Lens & Prism',
       category: 'Studio Photography' as const,
-      url: '/src/assets/images/service_video_apple_1797084593682.jpg',
+      url: serviceVideoImg,
       source: 'https://editablecompany.co.in/',
       author: 'Editable Creative Studio Visual Archive',
       license: 'Commercial Studio Asset',
-      fallback: '/src/assets/images/service_video_apple_1797084593682.jpg',
-      alt: 'Precision black cinema lens beside an optical prism refracting warm amber and teal light',
+      fallback: serviceVideoImg,
+      alt: 'Matte-black cinema lens beside a crystal prism refracting warm amber and cool steel-blue light',
     },
     software: {
       id: 'photo-service-software',
       title: 'Custom Software Modular Architecture',
       category: 'Studio Photography' as const,
-      url: '/src/assets/images/service_software_apple_1797084594352.jpg',
+      url: serviceSoftwareImg,
       source: 'https://editablecompany.co.in/',
       author: 'Editable Creative Studio Visual Archive',
       license: 'Commercial Studio Asset',
-      fallback: '/src/assets/images/service_software_apple_1797084594352.jpg',
-      alt: 'Precision CNC-milled space-black aluminum modular blocks with electric blue light channels',
+      fallback: serviceSoftwareImg,
+      alt: 'CNC-milled space-black anodized aluminum modular blocks with subtle recessed cool-blue light channels',
     },
   },
 
